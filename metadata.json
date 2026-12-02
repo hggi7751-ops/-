@@ -1,0 +1,6 @@
+{
+  "name": "محسن الواي فاي",
+  "description": "تطبيق أندرويد متكامل لتحليل شبكات الواي فاي وتداخل القنوات، اختبار السرعة والبنغ وDNS، ودليل تقني شامل لتحسين إعدادات الراوتر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

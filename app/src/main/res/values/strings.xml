@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">محسن الواي فاي</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_channels">القنوات</string>
+    <string name="nav_diagnostics">السرعة وDNS</string>
+    <string name="nav_guide">الدليل التقني</string>
+    <string name="permission_required_title">مطلوب صلاحية الموقع لفحص الواي فاي</string>
+    <string name="permission_required_desc">يتطلب نظام أندرويد صلاحية الموقع للوصول إلى اسم الشبكة المتصلة وفحص تداخل قنوات الشبكات المجاورة. لا يتم حفظ أو مشاركة موقعك إطلاقاً.</string>
+    <string name="grant_permission">منح الصلاحية</string>
+    <string name="location_off_title">خدمة الموقع غير مفعّلة</string>
+    <string name="location_off_desc">لتتمكن من قراءة اسم الشبكة ومسح القنوات المجاورة على أندرويد، يرجى تفعيل خدمة الموقع (GPS) من الإعدادات.</string>
+    <string name="open_location_settings">تفعيل الموقع</string>
+    <string name="wifi_disconnected">غير متصل بشبكة واي فاي</string>
+    <string name="open_wifi_settings">إعدادات الواي فاي</string>
+    <string name="open_router_admin">لوحة الراوتر</string>
+    <string name="scan_channels_now">فحص القنوات الآن</string>
+    <string name="run_speed_test">بدء اختبار السرعة</string>
+    <string name="run_dns_test">فحص أسرع DNS</string>
+    <string name="low_latency_mode">وضع الأداء المنخفض التأخير</string>
+</resources>
